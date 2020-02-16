@@ -1,6 +1,6 @@
 SideBar
 
-[Google](www.google.com.br)
+[Google](http://google.com.br)
 
 [[Paulo Anderson]]
 
